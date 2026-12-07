@@ -1,0 +1,13 @@
+{
+  "name": "skillshield-action",
+  "version": "1.0.0",
+  "description": "Deterministic zero-dependency GitHub Action security firewall for AI agent SKILL.md and MCP configs.",
+  "type": "module",
+  "main": "index.mjs",
+  "license": "MIT",
+  "homepage": "https://axionaut.github.io/GoldRush/skillshield/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/axionaut/skillshield-action.git"
+  }
+}

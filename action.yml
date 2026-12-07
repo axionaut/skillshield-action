@@ -1,0 +1,23 @@
+name: 'SkillShield Security Scanner'
+description: 'Deterministic zero-dependency security firewall for AI agent SKILL.md files and MCP configs (.mcp.json, mcp_config.json, claude_desktop_config.json).'
+author: 'axionaut'
+branding:
+  icon: 'shield'
+  color: 'yellow'
+inputs:
+  path:
+    description: 'Directory or file path to scan (defaults to repository root).'
+    required: false
+    default: '.'
+  fail-on:
+    description: 'Minimum verdict level to fail the check: BLOCK (default), WARN, CRITICAL, or NONE.'
+    required: false
+    default: 'BLOCK'
+outputs:
+  verdict:
+    description: 'Overall security verdict: PASS, WARN, or BLOCK.'
+  findings-count:
+    description: 'Total number of security findings detected across all scanned files.'
+runs:
+  using: 'node20'
+  main: 'index.mjs'
