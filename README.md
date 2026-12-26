@@ -50,9 +50,13 @@ jobs:
 
 - **Interactive Web Scanner (Free, Zero Login):** https://axionaut.github.io/GoldRush/skillshield/
 - **State of AI Agent & MCP Security Leaderboard:** https://axionaut.github.io/GoldRush/skillshield/leaderboard.html
-- **Live Remote MCP Endpoint (Streamable HTTP):** `https://goldrush-x402-api.goldrush-axionaut.workers.dev/mcp`
+- **Free Companion Scanners:** [SlopScore 2026 Repo Scanner](https://axionaut.github.io/GoldRush/slopscore/) · [TokenReceipt Burn Estimator](https://axionaut.github.io/GoldRush/tokenreceipt/)
+- **Live Remote MCP Endpoint (8 Tools, Streamable HTTP):** `https://goldrush-x402-api.goldrush-axionaut.workers.dev/mcp` ([Glama Connector](https://glama.ai/mcp/connectors/dev.workers.goldrush-axionaut.goldrush-x402-api/skill-shield))
 - **Live MPP Endpoint (Machine Payments Protocol):** `https://skillshield-mpp-api.goldrush-axionaut.workers.dev`
-- **SkillShield Pro Security CLI + CI Kit ($19 — 25% Off w/ `LAUNCH25`):** https://axionaut.gumroad.com/l/amyws/LAUNCH25
+- **Lifetime Offline Kits (25% Off w/ `LAUNCH25`):**
+  - [SkillShield Pro Security CLI + CI Kit ($19 → $14.25)](https://axionaut.gumroad.com/l/amyws/LAUNCH25)
+  - [SlopScore 2026 Pro Remediation Kit ($9 → $6.75)](https://axionaut.gumroad.com/l/wkkyj/LAUNCH25)
+  - [TokenReceipt Pro MV3 Extension Kit ($9 → $6.75)](https://axionaut.gumroad.com/l/tkuukr/LAUNCH25)
 
 ## License
 
